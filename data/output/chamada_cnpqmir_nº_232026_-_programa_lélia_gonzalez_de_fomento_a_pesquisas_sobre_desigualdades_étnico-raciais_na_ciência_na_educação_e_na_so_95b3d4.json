@@ -1,0 +1,42 @@
+{
+    "nome": "CHAMADA CNPQ/MIR Nº 23/2026 - PROGRAMA LÉLIA GONZALEZ DE FOMENTO A PESQUISAS SOBRE DESIGUALDADES ÉTNICO-RACIAIS NA CIÊNCIA, NA EDUCAÇÃO E NA SOCIEDADE BRASILEIRAS",
+    "descrição": "O CNPq torna pública a Chamada  CNPq/MIR Nº 23/2026  - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras, que tem por objeto fomentar a produção científica a respeito dos processos de formação e reprodução das desigualdades étnico-raciais e de suas implicações para a ciência, a educação e a sociedade brasileiras. Chamada",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-11-19",
+    "data_encerramento": "2027-03-01",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-11-19"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-03-01"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-11-19"
+        }
+    ],
+    "tags": [
+        "cnpq",
+        "chamada pública",
+        "pesquisa"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq"
+}

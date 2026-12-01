@@ -1,0 +1,47 @@
+{
+    "nome": "CHAMADA CNPQ Nº 34/2026 - AUXÍLIO À PROMOÇÃO DE EVENTOS CIENTÍFICOS, TECNOLÓGICOS E/OU DE INOVAÇÃO - ARC",
+    "descrição": "O CNPq torna pública a Chamada CNPq nº 34/2026, que tem por objeto a poiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País. Chamada  FAQ",
+    "orgão_fomento": "CNPQ",
+    "categoria": "inovação",
+    "status": "aberto",
+    "data_abertura": "2026-10-14",
+    "data_encerramento": "2026-12-04",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-10-14"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2026-12-04"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-10-14"
+        }
+    ],
+    "tags": [
+        "cnpq",
+        "chamada pública",
+        "inovação"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
+            "tipo": "pdf"
+        },
+        {
+            "titulo": "FAQ",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/FAQ_Chamada_ARC_34_2026.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq"
+}

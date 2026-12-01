@@ -1,0 +1,58 @@
+{
+    "nome": "EDITAL 20/2026 - PROPÓS",
+    "descrição": "Programa Institucional de Apoio à Pós-Graduação Stricto Sensu - PROPÓS\n\nO Edital PRPPG 20/2026 - PROPÓS estabelece diretrizes para a cadastro de reserva e concessão de bolsas de apoio aos Programas de Pós-graduação stricto sensu do Ifes. O objetivo é melhorar a formação de recursos humanos e o conhecimento nos cursos, além de estimular maior integração entre pesquisadores e estudantes de nível médio, graduação e pós-graduação. Serão disponibilizadas até cinco bolsas por curso.",
+    "orgão_fomento": "PRPPG/IFES",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-11-30",
+    "data_encerramento": "2026-12-15",
+    "link": "https://sigpesq.ifes.edu.br/publico/Editais.aspx?cod=302",
+    "cronograma": [
+        {
+            "evento": "início do período do edital",
+            "data": "2026-11-30"
+        },
+        {
+            "evento": "fim do período do edital",
+            "data": "2026-12-15"
+        },
+        {
+            "evento": "Lançamento do Edital",
+            "data": "2026-11-04"
+        },
+        {
+            "evento": "Período de envio das solicitações (Anexo I) pelos Coordenadores dos Programas",
+            "data": "2026-11-05"
+        },
+        {
+            "evento": "Publicação do resultado das solicitações",
+            "data": "2026-11-30"
+        },
+        {
+            "evento": "Período para envio do ANEXO VI - Formulário de Cadastro de Bolsista para Apoio Administrativo",
+            "data": "2026-11-30"
+        },
+        {
+            "evento": "Período para Inscrição dos planos de trabalho no Sigpesq",
+            "data": "2026-11-30"
+        },
+        {
+            "evento": "Envio do relatório final",
+            "data": "2027-11-30"
+        }
+    ],
+    "tags": [
+        "prppg",
+        "ifes",
+        "2026",
+        "pesquisa",
+        "bolsa"
+    ],
+    "anexos": [],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "estadual-ES",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "prppg_ifes"
+}
