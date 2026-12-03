@@ -12,6 +12,13 @@ Documento operacional para registrar a data de processamento dos fluxos do proje
 
 | Data/Hora | Fluxo | Resultado | Observações |
 | :-- | :-- | :-- | :-- |
+| 2026-12-02 22:29:58 -03:00 | `CNPQ` | Sucesso | Registry `cnpq`: 23 -> 24 (delta 1); `data/output/` com 745 JSONs; arquivos não-JSON: nenhum. Origem devolveu 10 itens brutos. |
+| 2026-12-02 22:29:08 -03:00 | `CAPES` | Sucesso | Registry `capes`: 34 -> 34 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 31 itens brutos. |
+| 2026-12-02 22:28:54 -03:00 | `PROEX_IFES` | Sucesso | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |
+| 2026-12-02 22:25:33 -03:00 | `PRPPG_IFES` | Sucesso | Registry `prppg_ifes`: 20 -> 20 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 110 itens brutos. |
+| 2026-12-02 22:25:10 -03:00 | `CONIF` | Sucesso | Registry `conif`: 13 -> 13 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 6 itens brutos. |
+| 2026-12-02 22:25:04 -03:00 | `FINEP` | Sucesso | Registry `finep`: 35 -> 35 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 32 itens brutos. |
+| 2026-12-02 22:25:00 -03:00 | `FAPES` | Atenção | Registry `fapes`: 85 -> 85 (delta 0); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
 | 2026-12-01 17:23:11 -03:00 | `CNPQ` | Sucesso | Registry `cnpq`: 16 -> 23 (delta 7); `data/output/` com 744 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |
 | 2026-12-01 17:19:49 -03:00 | `CAPES` | Sucesso | Registry `capes`: 32 -> 34 (delta 2); `data/output/` com 737 JSONs; arquivos não-JSON: nenhum. Origem devolveu 31 itens brutos. |
 | 2026-12-01 17:18:38 -03:00 | `PROEX_IFES` | Sucesso | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 735 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |

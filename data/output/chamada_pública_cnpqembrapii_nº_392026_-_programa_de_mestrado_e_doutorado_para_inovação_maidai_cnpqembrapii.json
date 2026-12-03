@@ -1,0 +1,57 @@
+{
+    "nome": "CHAMADA PÚBLICA CNPQ/EMBRAPII Nº 39/2026 - PROGRAMA DE MESTRADO E DOUTORADO PARA INOVAÇÃO (MAI/DAI) CNPQ/EMBRAPII",
+    "descrição": "A Chamada objetiva fortalecer a formação de recursos humanos qualificados e fomentar a pesquisa aplicada, o desenvolvimento tecnológico e a inovação em parceria com o setor empresarial. A iniciativa envolve estudantes de mestrado e doutorado em projetos de interesse das empresas, desenvolvidos nas Unidades Embrapii e nos Centros de Competência credenciados pela Embrapii, promovendo a integração entre academia e setor produtivo e estimulando o desenvolvimento de produtos, processos e soluções inovadoras com relevância econômica e social para o País. Chamada  Anexo II Anexo III FAQ",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-12-02",
+    "data_encerramento": "2027-02-12",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-12-02"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-02-12"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-12-02"
+        }
+    ],
+    "tags": [
+        "cnpq",
+        "chamada pública",
+        "pesquisa"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+            "tipo": "pdf"
+        },
+        {
+            "titulo": "Anexo II",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_II__Chamada39_2026CNPq_Embrapii_2857730.docx",
+            "tipo": "docx"
+        },
+        {
+            "titulo": "Anexo III",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_III_Chamada39_2026CNPQEmbrapii_2857735.docx",
+            "tipo": "docx"
+        },
+        {
+            "titulo": "FAQ",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/FAQ.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq"
+}
