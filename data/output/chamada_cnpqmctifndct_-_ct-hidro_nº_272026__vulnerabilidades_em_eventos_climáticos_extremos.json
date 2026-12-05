@@ -1,0 +1,52 @@
+{
+    "nome": "CHAMADA CNPQ/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – VULNERABILIDADES EM EVENTOS CLIMÁTICOS EXTREMOS",
+    "descrição": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e clima, e que visem o desenvolvimento de soluções tecnológicas que aumentem a capacidade de redução de tais vulnerabilidades em infraestruturas críticas, sistemas produtivos, ecossistemas e comunidades face a desastres climáticos, promovendo a integração entre a ciência e as políticas públicas municipais. A iniciativa integra o Programa de Monitoramento e Enfrentamento de Desastres Climáticos – SOS Clima Brasil do FNDCT. Chamada  ANEXO I - Modelo Estruturado de Proposta ANEXO II - Termo de Compromisso",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-12-04",
+    "data_encerramento": "2027-02-01",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-12-04"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-02-01"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-12-04"
+        }
+    ],
+    "tags": [
+        "cnpq",
+        "chamada pública",
+        "pesquisa"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+            "tipo": "pdf"
+        },
+        {
+            "titulo": "ANEXO I - Modelo Estruturado de Proposta",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_I___Modelo_Estruturado_de_Proposta.docx",
+            "tipo": "docx"
+        },
+        {
+            "titulo": "ANEXO II - Termo de Compromisso",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_II___Termo_de_Compromisso.docx",
+            "tipo": "docx"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq"
+}
