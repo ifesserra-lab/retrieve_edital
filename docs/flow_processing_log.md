@@ -12,6 +12,13 @@ Documento operacional para registrar a data de processamento dos fluxos do proje
 
 | Data/Hora | Fluxo | Resultado | Observações |
 | :-- | :-- | :-- | :-- |
+| 2026-12-08 10:57:00 -03:00 | `CNPQ` | Sucesso | Registry `cnpq`: 25 -> 25 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 11 itens brutos. |
+| 2026-12-08 10:56:59 -03:00 | `CAPES` | Sucesso | Registry `capes`: 34 -> 34 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 31 itens brutos. |
+| 2026-12-08 10:56:50 -03:00 | `PROEX_IFES` | Sucesso | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |
+| 2026-12-08 10:53:31 -03:00 | `PRPPG_IFES` | Sucesso | Registry `prppg_ifes`: 20 -> 20 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 110 itens brutos. |
+| 2026-12-08 10:53:10 -03:00 | `CONIF` | Sucesso | Registry `conif`: 14 -> 14 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 6 itens brutos. |
+| 2026-12-08 10:53:05 -03:00 | `FINEP` | Sucesso | Registry `finep`: 35 -> 35 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 32 itens brutos. |
+| 2026-12-08 10:53:01 -03:00 | `FAPES` | Atenção | Registry `fapes`: 85 -> 85 (delta 0); `data/output/` com 750 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
 | 2026-12-07 09:33:16 -03:00 | `CNPQ` | Sucesso | Registry `cnpq`: 25 -> 25 (delta 0); `data/output/` com 747 JSONs; arquivos não-JSON: nenhum. Origem devolveu 11 itens brutos. |
 | 2026-12-07 09:33:14 -03:00 | `CAPES` | Sucesso | Registry `capes`: 34 -> 34 (delta 0); `data/output/` com 747 JSONs; arquivos não-JSON: nenhum. Origem devolveu 31 itens brutos. |
 | 2026-12-07 09:33:02 -03:00 | `PROEX_IFES` | Sucesso | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 747 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |
