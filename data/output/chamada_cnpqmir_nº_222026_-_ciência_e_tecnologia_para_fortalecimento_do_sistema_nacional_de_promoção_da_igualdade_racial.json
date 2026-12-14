@@ -1,0 +1,42 @@
+{
+    "nome": "CHAMADA CNPQ/MIR Nº 22/2026 - CIÊNCIA E TECNOLOGIA PARA FORTALECIMENTO DO SISTEMA NACIONAL DE PROMOÇÃO DA IGUALDADE RACIAL",
+    "descrição": "O CNPq torna pública a Chamada  CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial, que tem por objeto apoiar projetos que visem contribuir significativamente para o desenvolvimento científico e tecnológico do País por meio de estudos e pesquisas que contribuam para o fortalecimento do Sistema Nacional de Promoção da Igualdade Racial – Sinapir. Chamada",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-12-14",
+    "data_encerramento": "2027-02-15",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-12-14"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-02-15"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-12-14"
+        }
+    ],
+    "tags": [
+        "cnpq",
+        "chamada pública",
+        "pesquisa"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq"
+}
