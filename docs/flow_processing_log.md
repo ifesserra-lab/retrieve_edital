@@ -12,6 +12,13 @@ Documento operacional para registrar a data de processamento dos fluxos do proje
 
 | Data/Hora | Fluxo | Resultado | Observações |
 | :-- | :-- | :-- | :-- |
+| 2026-12-19 05:54:12 -03:00 | `CNPQ` | Atenção | Registry `cnpq`: 26 -> 26 (delta 0); `data/output/` com 756 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
+| 2026-12-19 05:53:41 -03:00 | `CAPES` | Atenção | Registry `capes`: 37 -> 37 (delta 0); `data/output/` com 756 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
+| 2026-12-19 05:52:41 -03:00 | `PROEX_IFES` | Atenção | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 756 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
+| 2026-12-19 05:51:40 -03:00 | `PRPPG_IFES` | Atenção | Registry `prppg_ifes`: 20 -> 20 (delta 0); `data/output/` com 756 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
+| 2026-12-19 05:51:09 -03:00 | `CONIF` | Sucesso | Registry `conif`: 14 -> 15 (delta 1); `data/output/` com 756 JSONs; arquivos não-JSON: nenhum. Origem devolveu 6 itens brutos. |
+| 2026-12-19 05:50:13 -03:00 | `FINEP` | Sucesso | Registry `finep`: 35 -> 36 (delta 1); `data/output/` com 755 JSONs; arquivos não-JSON: nenhum. Origem devolveu 33 itens brutos. |
+| 2026-12-19 05:50:08 -03:00 | `FAPES` | Atenção | Registry `fapes`: 85 -> 85 (delta 0); `data/output/` com 754 JSONs; arquivos não-JSON: nenhum. Origem devolveu 0 itens brutos. A origem não devolveu nenhum item — verificar se o portal mudou. |
 | 2026-12-18 06:07:36 -03:00 | `CNPQ` | Sucesso | Registry `cnpq`: 26 -> 26 (delta 0); `data/output/` com 754 JSONs; arquivos não-JSON: nenhum. Origem devolveu 12 itens brutos. |
 | 2026-12-18 06:06:44 -03:00 | `CAPES` | Sucesso | Registry `capes`: 36 -> 37 (delta 1); `data/output/` com 754 JSONs; arquivos não-JSON: nenhum. Origem devolveu 34 itens brutos. |
 | 2026-12-18 06:06:29 -03:00 | `PROEX_IFES` | Sucesso | Registry `proex_ifes`: 0 -> 0 (delta 0); `data/output/` com 753 JSONs; arquivos não-JSON: nenhum. Origem devolveu 9 itens brutos. |
